@@ -21,8 +21,8 @@ Orçamento, pagamentos e recebimentos vinham de sistemas e planilhas diferentes.
 <table>
 <thead>
 <tr>
-<th width="50%" align="left"><a href="https://github.com/matheuscorreiafranca/PulseOps-AI">PulseOps AI ↗</a></th>
-<th width="50%" align="left"><a href="https://github.com/matheuscorreiafranca/radar-economico-brasil">Radar Econômico Brasil ↗</a></th>
+<th width="50%" align="left"><a href="https://github.com/matheuscorreiafranca/PulseOps-AI">PulseOps AI</a></th>
+<th width="50%" align="left"><a href="https://github.com/matheuscorreiafranca/radar-economico-brasil">Radar Econômico Brasil</a></th>
 </tr>
 </thead>
 <tbody>
@@ -31,13 +31,17 @@ Orçamento, pagamentos e recebimentos vinham de sistemas e planilhas diferentes.
 <td valign="top"><a href="https://github.com/matheuscorreiafranca/radar-economico-brasil"><img src="https://github.com/matheuscorreiafranca/radar-economico-brasil/raw/main/docs/dashboard.png" alt="Painel do Radar Econômico Brasil com indicadores e séries históricas" width="100%"></a></td>
 </tr>
 <tr>
-<td valign="top">Copiloto de incidentes. Mostra de onde vêm as evidências e exige aprovação humana para a proposta de remediação.<br><br><strong>React · TypeScript · Fastify</strong></td>
-<td valign="top">Painel de indicadores do Banco Central e do IBGE, com atualização incremental e previsão do IBC-Br comparada a uma referência simples.<br><br><strong>Next.js · TypeScript · SQLite</strong></td>
+<td valign="top">Copiloto de incidentes. Mostra de onde vêm as evidências e exige aprovação humana para a proposta de remediação.</td>
+<td valign="top">Painel de indicadores do Banco Central e do IBGE, com atualização incremental e previsão do IBC-Br comparada a uma referência simples.</td>
+</tr>
+<tr>
+<td><strong>React · TypeScript · Fastify</strong></td>
+<td><strong>Next.js · TypeScript · SQLite</strong></td>
 </tr>
 </tbody>
 </table>
 
-**[VoluntaMais ↗](https://github.com/matheuscorreiafranca/TCC-Voluntariado)** · Projeto acadêmico em equipe. Instituições publicam oportunidades, voluntários se candidatam e coordenadores acompanham as candidaturas. **Next.js · ASP.NET Core · MySQL**
+**[VoluntaMais](https://github.com/matheuscorreiafranca/TCC-Voluntariado)** · Projeto acadêmico em equipe. Instituições publicam oportunidades, voluntários se candidatam e coordenadores acompanham as candidaturas. **Next.js · ASP.NET Core · MySQL**
 
 ---
 
