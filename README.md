@@ -1,48 +1,52 @@
-<img src="./assets/portfolio-hero.png" alt="Matheus Correia de França — Engenharia de software para operações reais" width="100%">
+# Matheus Correia de França
 
-**Backend, integrações e automação de sistemas corporativos.**  
-[**Ver projetos ↓**](#projetos-públicos) · [E-mail](mailto:matheuscorreiadefranca@gmail.com) · Laravel · .NET · SQL · TypeScript
+**Desenvolvedor full stack · Backend, integrações e sistemas corporativos**
+
+Desenvolvi e sustento um ERP usado por equipes de financeiro, RH e operações. Trabalho da regra de negócio à implantação, com foco em integrar sistemas, automatizar rotinas e fazer os dados chegarem a quem decide.
+
+[**ERP em produção**](#erp-corporativo-em-produção) · [**Projetos**](#projetos) · [**Contato**](mailto:matheuscorreiadefranca@gmail.com)
 
 ## ERP corporativo em produção
 
-Desenvolvo e sustento um ERP que integra dados do financeiro, do RH e da operação. No financeiro, reuni orçamento, pagamentos e recebimentos para que a equipe acompanhe na mesma tela o que foi previsto, pago e segue em aberto.
+### Da conciliação manual à visão financeira do ERP
 
-**Fontes de dados → Validação das cargas → BI e operação**
+Orçamento, pagamentos e recebimentos vinham de sistemas e planilhas diferentes. Implementei a consolidação no ERP para que o financeiro acompanhasse **previsto, pago e em aberto** na mesma tela, com recortes para conferir os valores.
 
-<details>
-<summary><strong>Ler estudo de caso</strong></summary>
+> **Uma decisão de engenharia.** Registrei o resultado de cada execução das integrações. Quando uma carga falha, a equipe consegue identificar a execução afetada, conferir o que aconteceu e decidir o que reprocessar.
 
-As informações vinham de sistemas e planilhas diferentes. A consolidação trouxe esses registros para uma visão única, com filtros e detalhamento próximos dos indicadores. Nas integrações, passei a registrar o resultado de cada execução para localizar falhas e identificar quais cargas precisavam ser reprocessadas.
+**Amostra pública em Laravel** · O [Sistema de Distribuição](https://github.com/matheuscorreiafranca/sistema-distribuicao-produtos) mostra outro fluxo operacional completo: solicitação de produtos, aprovação e movimentação de estoque entre unidades. **Laravel · PHP · Redis**
 
-</details>
+## Projetos
 
-## Projetos públicos
-
-<table width="100%">
+<table>
+<thead>
 <tr>
-<td width="33%" valign="top">
-<strong>Sistema de Distribuição</strong><br>
-Estoque, solicitações e aprovações entre unidades.<br><br>
-<a href="https://github.com/matheuscorreiafranca/sistema-distribuicao-produtos">Ver código ↗</a>
-</td>
-<td width="33%" valign="top">
-<strong>PulseOps AI</strong><br>
-Investigação de incidentes com fontes e aprovação humana.<br><br>
-<a href="https://github.com/matheuscorreiafranca/PulseOps-AI">Ver código ↗</a>
-</td>
-<td width="33%" valign="top">
-<strong>VoluntaMais</strong><br>
-Plataforma de voluntariado em equipe com Next.js e .NET.<br><br>
-<a href="https://github.com/matheuscorreiafranca/TCC-Voluntariado">Ver código ↗</a>
-</td>
+<th width="50%" align="left"><a href="https://github.com/matheuscorreiafranca/PulseOps-AI">PulseOps AI ↗</a></th>
+<th width="50%" align="left"><a href="https://github.com/matheuscorreiafranca/radar-economico-brasil">Radar Econômico Brasil ↗</a></th>
 </tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top"><a href="https://github.com/matheuscorreiafranca/PulseOps-AI"><img src="https://github.com/matheuscorreiafranca/PulseOps-AI/raw/main/docs/images/dashboard.png" alt="Painel do PulseOps AI com saúde dos serviços e incidentes" width="100%"></a></td>
+<td valign="top"><a href="https://github.com/matheuscorreiafranca/radar-economico-brasil"><img src="https://github.com/matheuscorreiafranca/radar-economico-brasil/raw/main/docs/dashboard.png" alt="Painel do Radar Econômico Brasil com indicadores e séries históricas" width="100%"></a></td>
+</tr>
+<tr>
+<td valign="top">Copiloto de incidentes. Mostra de onde vêm as evidências e exige aprovação humana para a proposta de remediação.<br><br><strong>React · TypeScript · Fastify</strong></td>
+<td valign="top">Painel de indicadores do Banco Central e do IBGE, com atualização incremental e previsão do IBC-Br comparada a uma referência simples.<br><br><strong>Next.js · TypeScript · SQLite</strong></td>
+</tr>
+</tbody>
 </table>
 
-Análise e Desenvolvimento de Sistemas · IFSP Campus Cubatão
+**[VoluntaMais ↗](https://github.com/matheuscorreiafranca/TCC-Voluntariado)** · Projeto acadêmico em equipe. Instituições publicam oportunidades, voluntários se candidatam e coordenadores acompanham as candidaturas. **Next.js · ASP.NET Core · MySQL**
+
+---
+
+**Formação** · Análise e Desenvolvimento de Sistemas, IFSP Campus Cubatão  
+**Stack principal** · PHP/Laravel, SQL, TypeScript/React e C#/.NET
 
 <details>
 <summary>English summary</summary>
 
-I'm a full-stack developer focused on backend engineering, integrations, and enterprise systems. I built and maintain a production ERP used by finance, HR, and operations teams. In finance, I brought budget, payment, and receivables data together and made integration runs traceable so the team could identify failed imports for reprocessing.
+I'm a full-stack developer focused on backend engineering, integrations, and enterprise systems. I built and maintain a production ERP used by finance, HR, and operations teams. For finance, I consolidated budget, payment, and receivables data and made integration runs traceable so the team could investigate failures and identify imports to reprocess.
 
 </details>
