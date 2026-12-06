@@ -1,28 +1,48 @@
-# Matheus Correia de França
+<img src="./assets/portfolio-hero.png" alt="Matheus Correia de França — Engenharia de software para operações reais" width="100%">
 
-**Desenvolvedor full stack · Backend, integrações e sistemas corporativos**
-
-Desenvolvo sistemas que as equipes usam para tocar a operação. Meu trabalho passa por entender a rotina de cada área, transformar as regras em software e acompanhar o que acontece quando a entrega entra em produção.
+**Backend, integrações e automação de sistemas corporativos.**  
+[**Ver projetos ↓**](#projetos-públicos) · [E-mail](mailto:matheuscorreiadefranca@gmail.com) · Laravel · .NET · SQL · TypeScript
 
 ## ERP corporativo em produção
 
-No financeiro, orçamento, pagamentos e recebimentos estavam em sistemas e planilhas diferentes. Desenvolvi a consolidação desses dados no ERP para que a equipe pudesse acompanhar, na mesma tela, o que estava previsto, o que foi pago e o que seguia em aberto.
+Desenvolvo e sustento um ERP que integra dados do financeiro, do RH e da operação. No financeiro, reuni orçamento, pagamentos e recebimentos para que a equipe acompanhe na mesma tela o que foi previsto, pago e segue em aberto.
 
-Nas rotinas de integração, registrei o resultado de cada execução para que a equipe pudesse localizar falhas e identificar quais cargas precisavam ser reprocessadas. Também sustento módulos usados por RH e operações.
+**Fontes de dados → Validação das cargas → BI e operação**
+
+<details>
+<summary><strong>Ler estudo de caso</strong></summary>
+
+As informações vinham de sistemas e planilhas diferentes. A consolidação trouxe esses registros para uma visão única, com filtros e detalhamento próximos dos indicadores. Nas integrações, passei a registrar o resultado de cada execução para localizar falhas e identificar quais cargas precisavam ser reprocessadas.
+
+</details>
 
 ## Projetos públicos
 
-- **[Sistema de Distribuição](https://github.com/matheuscorreiafranca/sistema-distribuicao-produtos)** — Aplicação Laravel que acompanha a solicitação de produtos, a aprovação e a movimentação de estoque entre unidades.
-- **[PulseOps AI](https://github.com/matheuscorreiafranca/PulseOps-AI)** — Copiloto de incidentes que mostra as ferramentas consultadas e as fontes da análise. Toda proposta de remediação passa por uma decisão humana.
-- **[VoluntaMais](https://github.com/matheuscorreiafranca/TCC-Voluntariado)** — Projeto acadêmico em equipe com Next.js e ASP.NET Core. Instituições publicam oportunidades, voluntários se candidatam e as instituições acompanham as inscrições.
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+<strong>Sistema de Distribuição</strong><br>
+Estoque, solicitações e aprovações entre unidades.<br><br>
+<a href="https://github.com/matheuscorreiafranca/sistema-distribuicao-produtos">Ver código ↗</a>
+</td>
+<td width="33%" valign="top">
+<strong>PulseOps AI</strong><br>
+Investigação de incidentes com fontes e aprovação humana.<br><br>
+<a href="https://github.com/matheuscorreiafranca/PulseOps-AI">Ver código ↗</a>
+</td>
+<td width="33%" valign="top">
+<strong>VoluntaMais</strong><br>
+Plataforma de voluntariado em equipe com Next.js e .NET.<br><br>
+<a href="https://github.com/matheuscorreiafranca/TCC-Voluntariado">Ver código ↗</a>
+</td>
+</tr>
+</table>
 
-**Tecnologias** · PHP/Laravel, SQL, TypeScript/React e C#/.NET  
-**Formação** · Análise e Desenvolvimento de Sistemas, IFSP Campus Cubatão  
-**Contato** · [E-mail profissional](mailto:matheuscorreiadefranca@gmail.com)
+Análise e Desenvolvimento de Sistemas · IFSP Campus Cubatão
 
 <details>
 <summary>English summary</summary>
 
-I'm a full-stack developer focused on backend engineering, integrations, and enterprise systems. I built and maintain a production ERP used by finance, HR, and operations teams. In finance, I brought budget, payment, and receivables data together and made integration runs traceable so the team could identify and reprocess failed imports.
+I'm a full-stack developer focused on backend engineering, integrations, and enterprise systems. I built and maintain a production ERP used by finance, HR, and operations teams. In finance, I brought budget, payment, and receivables data together and made integration runs traceable so the team could identify failed imports for reprocessing.
 
 </details>
